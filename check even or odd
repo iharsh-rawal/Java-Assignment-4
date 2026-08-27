@@ -1,0 +1,36 @@
+import java.util.Scanner;
+
+public class EvenOddPositiveNegative {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        System.out.print("Enter a number: ");
+        int number = sc.nextInt();
+
+        // Check positive, negative, or zero
+        if (number > 0) {
+            System.out.println("The number is Positive.");
+            // Check even or odd
+            if (number % 2 == 0) {
+                System.out.println("The number is Even.");
+            } else {
+                System.out.println("The number is Odd.");
+            }
+
+        } else if (number < 0) {
+            System.out.println("The number is Negative.");
+
+            // Check even or odd
+            if (number % 2 == 0) {
+                System.out.println("The number is Even.");
+            } else {
+                System.out.println("The number is Odd.");
+            }
+
+        } else {
+            System.out.println("The number is Zero.");
+        }
+
+        sc.close();
+    }
+}
